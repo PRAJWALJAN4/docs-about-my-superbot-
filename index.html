@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LangGraph AI | Project Docs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com');
+        body { font-family: 'Inter', sans-serif; background-color: #0d1117; color: #c9d1d9; }
+        code { font-family: 'JetBrains Mono', monospace; background: #161b22; padding: 2px 6px; border-radius: 4px; color: #79c0ff; }
+        .terminal-header { background: #161b22; border-bottom: 1px solid #30363d; }
+        .content-card { background: #0d1117; border: 1px solid #30363d; border-radius: 6px; }
+        .accent-border { border-left: 4px solid #238636; }
+        .badge { background: #21262d; border: 1px solid #30363d; padding: 4px 12px; border-radius: 20px; font-size: 12px; }
+    </style>
+</head>
+<body class="p-4 md:p-10">
+
+    <div class="max-w-4xl mx-auto">
+        <!-- Header -->
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 pb-6 border-bottom border-gray-800">
+            <div>
+                <h1 class="text-3xl font-bold text-white flex items-center gap-2">
+                    <span class="text-green-500">🤖</span> LangGraph Agentic AI
+                </h1>
+                <p class="text-gray-500 mt-2">High-performance chatbot powered by Groq LPU</p>
+            </div>
+            <div class="mt-4 md:mt-0 flex gap-2">
+                <span class="badge">Llama 3.3</span>
+                <span class="badge">DeepSeek-R1</span>
+                <span class="badge text-green-400">Online</span>
+            </div>
+        </div>
+
+        <!-- Main Content Section -->
+        <div class="content-card p-6 md:p-8">
+            
+            <section class="mb-10">
+                <h2 class="text-xl font-semibold text-white mb-4 border-b border-gray-800 pb-2">🚀 Overview</h2>
+                <p class="leading-relaxed mb-4">
+                    A stateful AI agent delivering near-instant responses (<strong>500+ tokens/sec</strong>). 
+                    It solves latency issues by offloading inference to Groq infrastructure.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
+                    <div class="p-4 bg-[#161b22] rounded-lg accent-border">
+                        <h4 class="text-white font-bold text-sm">Stateful Reasoning</h4>
+                        <p class="text-sm text-gray-400">LangGraph memory persistence.</p>
+                    </div>
+                    <div class="p-4 bg-[#161b22] rounded-lg accent-border">
+                        <h4 class="text-white font-bold text-sm">Real-time Search</h4>
+                        <p class="text-sm text-gray-400">Integrated Tavily web access.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mb-10">
+                <h2 class="text-xl font-semibold text-white mb-4 border-b border-gray-800 pb-2">🛠️ Technical Setup</h2>
+                <div class="bg-black rounded-lg p-4 text-sm overflow-x-auto">
+                    <p class="text-gray-500 mb-2"># Clone and install</p>
+                    <p class="text-green-400">$ git clone [private-repo]</p>
+                    <p class="text-green-400">$ pip install -r requirements.txt</p>
+                    <p class="text-gray-500 mt-4 mb-2"># Environmental Variables</p>
+                    <p><span class="text-pink-400">GROQ_API_KEY</span>=your_key</p>
+                    <p><span class="text-pink-400">TAVILY_API_KEY</span>=your_key</p>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="text-xl font-semibold text-white mb-4 border-b border-gray-800 pb-2">📜 License</h2>
+                <p class="text-sm text-gray-400">Released under the MIT License. Open for modification and scaling.</p>
+            </section>
+        </div>
+
+        <footer class="mt-8 text-center text-gray-600 text-xs">
+            &copy; 2024 AI Agent Project • Built with Streamlit & LangGraph
+        </footer>
+    </div>
+
+</body>
+</html>
+
